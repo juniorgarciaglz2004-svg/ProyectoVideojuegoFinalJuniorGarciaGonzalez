@@ -1,0 +1,6 @@
+Control Personaje 
+A Y D (izquierda y derecha)
+Espacio(Salto) (Tienes doble salto)
+
+Nivel 
+(Las tiendas de campaña o de circo funcionan como trampolin)
